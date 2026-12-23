@@ -1,0 +1,11 @@
+[package]
+name = "spool"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Inspect Claude Code, Codex and OMP session logs offline"
+
+[dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"

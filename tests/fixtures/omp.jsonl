@@ -1,0 +1,4 @@
+{"type":"session","id":"demo","version":3}
+{"type":"message","message":{"role":"user","content":[{"type":"text","text":"Read demo"}]}}
+{"type":"message","message":{"role":"assistant","content":[{"type":"text","text":"Reading"},{"type":"toolCall","id":"c1","name":"read","arguments":{"path":"demo"}}]}}
+{"type":"message","message":{"role":"toolResult","toolCallId":"c1","content":[{"type":"text","text":"hello"}]}}

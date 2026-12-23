@@ -1,0 +1,5 @@
+{"type":"session_meta","payload":{"id":"demo"}}
+{"type":"response_item","payload":{"type":"message","role":"user","content":[{"type":"input_text","text":"Read demo"}]}}
+{"type":"response_item","payload":{"type":"message","role":"assistant","content":[{"type":"output_text","text":"Reading"}]}}
+{"type":"response_item","payload":{"type":"function_call","call_id":"c1","name":"read","arguments":"{\"path\":\"demo\"}"}}
+{"type":"response_item","payload":{"type":"function_call_output","call_id":"c1","output":"hello"}}
